@@ -10,7 +10,7 @@
 
 国内 ChatGPT 相关服务入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ## 一、用 ChatGPT 写英文开发信
 
